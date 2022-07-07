@@ -1,22 +1,27 @@
-# Creating an SCP 
+To create an SCP follow the steps below
 
-Creating an SCP has a few major steps with 
+***
 
-## Page creation
-
-# Setup
+#### Page Setup
 
 * Creating a new folder within the platform
 * Creating a new category and sub-category
-
-# 
-
 * Clone the required pages 
 * Changing the hierarchy of these pages
 * Changing the folder of the pages
 * Changing the category of each page
-* 
-* Configuring a URL redirect
+
+***
+
+#### Content blocks
+* Create a new header block
+* Create a new search bar
+
+***
+
+#### Menu
+* Add new menu location
+* Create a new menu within appearance 
 
 
 
