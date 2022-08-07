@@ -31,7 +31,7 @@ XXX-XXX Scientific Statements (Child)
 
 ![Screenshot 2022-08-07 at 21 13 19](https://user-images.githubusercontent.com/107253232/183309686-d3b75c88-1fb1-44f0-859d-5eaf25f236c6.png)
 
-## Create a new older
+## Create a new folder
 We use a plugin called folders to allow us to put each SCP into its own folder. 
 You will see that each SCP folder has 10 pages within it.
 
